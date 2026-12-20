@@ -172,18 +172,37 @@
 @media (max-width: 850px) {
   .sidebar {
     min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sideDivider,
+  .miniMastery {
+    display: none;
+  }
+
+  .practiceBlock,
+  .studyBlock {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 7px;
   }
 
-  .sidebar > .sectionLabel,
-  .sidebar > .sideDivider,
-  .sidebar > .selectLabel,
-  .sidebar > select,
-  .sidebar > .filterList,
-  .sidebar > .miniMastery {
+  .practiceBlock .sectionLabel,
+  .studyBlock .sectionLabel,
+  .studyBlock .selectLabel {
     display: none;
+  }
+
+  .studyBlock select {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 9px 10px;
+  }
+
+  .studyBlock .filterList {
+    display: contents;
   }
 
   .modeButton {
@@ -197,6 +216,31 @@
 
   .modeButton b {
     font-size: var(--text-sm);
+  }
+
+  .filterList button {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin: 0;
+    padding: 8px 5px;
+    text-align: center;
+    font-size: var(--text-xs);
+    line-height: var(--leading-normal);
+    border: 1px solid transparent;
+  }
+
+  .filterList button.selected {
+    border-color: var(--mode-active-border);
+    background: var(--mode-active-bg);
+    color: var(--mode-active-text);
+  }
+
+  .filterList span {
+    font-size: var(--text-2xs);
+    color: inherit;
+    opacity: 0.75;
   }
 }
 

@@ -31,64 +31,68 @@ export function Sidebar({
 }: SidebarProps) {
   return (
     <aside className={styles.sidebar}>
-      <div className={styles.sectionLabel}>PRACTICE MODE</div>
-      <button
-        type="button"
-        className={`${styles.modeButton} ${mode === 'flashcards' ? styles.active : ''}`}
-        onClick={() => onStartMode('flashcards')}
-      >
-        <span className={styles.modeIcon}>▤</span>
-        <span>
-          <b>Flashcards</b>
-          <small>Recall the phrase</small>
-        </span>
-      </button>
-      <button
-        type="button"
-        className={`${styles.modeButton} ${mode === 'multiple-choice' ? styles.active : ''}`}
-        onClick={() => onStartMode('multiple-choice')}
-      >
-        <span className={styles.modeIcon}>◉</span>
-        <span>
-          <b>Multiple choice</b>
-          <small>Choose the right phrase</small>
-        </span>
-      </button>
-      <button
-        type="button"
-        className={`${styles.modeButton} ${mode === 'quick-recall' ? styles.active : ''}`}
-        onClick={() => onStartMode('quick-recall')}
-      >
-        <span className={styles.modeIcon}>✎</span>
-        <span>
-          <b>Quick recall</b>
-          <small>Think, then reveal</small>
-        </span>
-      </button>
-      <div className={styles.sideDivider} />
-      <div className={styles.sectionLabel}>YOUR STUDY SET</div>
-      <label className={styles.selectLabel}>
-        Category <ChevronDown size={14} />
-      </label>
-      <select value={category} onChange={e => onCategoryChange(e.target.value)}>
-        {categories.map(c => (
-          <option key={c}>{c}</option>
-        ))}
-      </select>
-      <div className={styles.filterList}>
-        <button type="button" className={filter === 'all' ? styles.selected : ''} onClick={() => onStartFilter('all')}>
-          All phrases <span>{allPhrasesCount}</span>
-        </button>
-        <button type="button" className={filter === 'new' ? styles.selected : ''} onClick={() => onStartFilter('new')}>
-          Not reviewed <span>{notReviewedCount}</span>
+      <div className={styles.practiceBlock}>
+        <div className={styles.sectionLabel}>PRACTICE MODE</div>
+        <button
+          type="button"
+          className={`${styles.modeButton} ${mode === 'flashcards' ? styles.active : ''}`}
+          onClick={() => onStartMode('flashcards')}
+        >
+          <span className={styles.modeIcon}>▤</span>
+          <span>
+            <b>Flashcards</b>
+            <small>Recall the phrase</small>
+          </span>
         </button>
         <button
           type="button"
-          className={filter === 'missed' ? styles.selected : ''}
-          onClick={() => onStartFilter('missed')}
+          className={`${styles.modeButton} ${mode === 'multiple-choice' ? styles.active : ''}`}
+          onClick={() => onStartMode('multiple-choice')}
         >
-          Review missed <span>{missedReviewCount}</span>
+          <span className={styles.modeIcon}>◉</span>
+          <span>
+            <b>Multiple choice</b>
+            <small>Choose the right phrase</small>
+          </span>
         </button>
+        <button
+          type="button"
+          className={`${styles.modeButton} ${mode === 'quick-recall' ? styles.active : ''}`}
+          onClick={() => onStartMode('quick-recall')}
+        >
+          <span className={styles.modeIcon}>✎</span>
+          <span>
+            <b>Quick recall</b>
+            <small>Think, then reveal</small>
+          </span>
+        </button>
+      </div>
+      <div className={styles.sideDivider} />
+      <div className={styles.studyBlock}>
+        <div className={styles.sectionLabel}>YOUR STUDY SET</div>
+        <label className={styles.selectLabel}>
+          Category <ChevronDown size={14} />
+        </label>
+        <select value={category} onChange={e => onCategoryChange(e.target.value)}>
+          {categories.map(c => (
+            <option key={c}>{c}</option>
+          ))}
+        </select>
+        <div className={styles.filterList}>
+          <button type="button" className={filter === 'all' ? styles.selected : ''} onClick={() => onStartFilter('all')}>
+            All phrases <span>{allPhrasesCount}</span>
+          </button>
+          <button type="button" className={filter === 'new' ? styles.selected : ''} onClick={() => onStartFilter('new')}>
+            Not reviewed <span>{notReviewedCount}</span>
+          </button>
+          <button
+            type="button"
+            className={filter === 'missed' ? styles.selected : ''}
+            onClick={() => onStartFilter('missed')}
+          >
+            Review missed <span>{missedReviewCount}</span>
+          </button>
+        </div>
       </div>
       <div className={styles.sideDivider} />
       <div className={styles.miniMastery}>
