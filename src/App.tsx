@@ -129,7 +129,14 @@ export default function App() {
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.target instanceof HTMLSelectElement) return
-      if (e.key === 'ArrowRight' && mode !== 'multiple-choice') next()
+      if (e.key === 'ArrowRight') {
+        e.preventDefault()
+        next()
+      }
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault()
+        previous()
+      }
       if (e.key === ' ' && mode === 'flashcards') {
         e.preventDefault()
         setRevealed(v => !v)
