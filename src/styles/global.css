@@ -123,6 +123,16 @@
 
   --meta-sep: #c8ced9;
 
+  /* Typography — rem-based for zoom/respect user font settings */
+  --text-2xs: 0.6875rem; /* 11px — uppercase labels, footer */
+  --text-xs: 0.875rem; /* 14px — meta, pills, hints */
+  --text-sm: 0.9375rem; /* 15px — buttons, sidebar, secondary UI */
+  --text-base: 1rem; /* 16px — body & primary UI copy */
+  --text-lg: 1.125rem; /* 18px */
+  --leading-tight: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
   font-family: 'DM Sans', sans-serif;
   color: var(--text);
   background: var(--bg);
@@ -263,6 +273,8 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
   background: var(--bg-body);
   color: var(--text);
   transition: background 0.25s ease, color 0.2s ease;
