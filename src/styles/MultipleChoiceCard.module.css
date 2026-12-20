@@ -1,0 +1,118 @@
+.mcTurnArea {
+  padding: 0 0 4px;
+}
+
+.mcTurnPrompt {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--text-muted);
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  border: 1px solid var(--choice-border);
+  background: var(--choice-bg);
+  color: var(--text);
+  padding: 12px;
+  border-radius: 9px;
+  font: 600 var(--text-base) 'DM Sans', sans-serif;
+  cursor: pointer;
+  min-height: 52px;
+  line-height: var(--leading-normal);
+}
+
+.choice span {
+  height: 23px;
+  width: 23px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--choice-badge-bg);
+  color: var(--choice-badge-text);
+  font-size: var(--text-xs);
+  flex-shrink: 0;
+}
+
+.choice:hover:not(:disabled) {
+  border-color: var(--choice-hover-border);
+  background: var(--choice-hover-bg);
+}
+
+.choice.correct {
+  border-color: var(--choice-correct-border);
+  background: var(--choice-correct-bg);
+  color: var(--choice-correct-text);
+}
+
+.choice.wrong {
+  border-color: var(--choice-wrong-border);
+  background: var(--choice-wrong-bg);
+  color: var(--choice-wrong-text);
+}
+
+.choice svg {
+  margin-left: auto;
+}
+
+.choice:disabled {
+  cursor: default;
+}
+
+.feedback {
+  margin-top: 16px;
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.feedback.good {
+  background: var(--feedback-good-bg);
+  border: 1px solid var(--feedback-good-border);
+  color: var(--feedback-good-text);
+}
+
+.feedback.bad {
+  background: var(--feedback-bad-bg);
+  border: 1px solid var(--feedback-bad-border);
+  color: var(--feedback-bad-text);
+}
+
+.feedback p {
+  margin: 5px 0;
+  color: var(--text-muted);
+}
+
+.feedback em {
+  font-size: var(--text-xs);
+  color: var(--text-subtle);
+}
+
+.feedback button {
+  float: right;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 600 var(--text-xs) 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .choices {
+    grid-template-columns: 1fr;
+  }
+}

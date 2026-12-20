@@ -1,0 +1,12 @@
+.footer {
+  text-align: center;
+  color: var(--footer);
+  font-size: var(--text-2xs);
+  letter-spacing: 1.4px;
+  padding: 24px;
+}
+
+.footer span {
+  color: var(--accent);
+  margin: 0 6px;
+}

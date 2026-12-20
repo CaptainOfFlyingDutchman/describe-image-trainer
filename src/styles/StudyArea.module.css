@@ -1,0 +1,81 @@
+.studyArea {
+  min-width: 0;
+}
+
+.studyHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3px 0 20px;
+}
+
+.eyebrow {
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  letter-spacing: 1.65px;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  height: 4px;
+  width: 4px;
+  border-radius: 50%;
+  background: var(--text-faint);
+}
+
+.studyHeading h2 {
+  font: 700 23px Manrope, sans-serif;
+  letter-spacing: -0.6px;
+  margin: 8px 0 0;
+  color: var(--text);
+}
+
+.iconButton {
+  height: 36px;
+  width: 36px;
+  border: 1px solid var(--icon-button-border);
+  border-radius: 10px;
+  background: var(--icon-button-bg);
+  color: var(--icon-button-text);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  color: var(--icon-hover-text);
+  border-color: var(--icon-hover-border);
+}
+
+.cardMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  color: var(--text-subtle);
+  font-size: var(--text-xs);
+}
+
+.cardMeta i {
+  font-style: normal;
+  color: var(--meta-sep);
+  margin: 0 3px;
+}
+
+.categoryPill {
+  background: var(--pill-bg);
+  color: var(--pill-text);
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .studyHeading h2 {
+    font-size: 19px;
+  }
+}

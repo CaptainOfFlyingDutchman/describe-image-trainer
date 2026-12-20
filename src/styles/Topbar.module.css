@@ -1,0 +1,105 @@
+.topbar {
+  height: 76px;
+  border-bottom: 1px solid var(--topbar-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(calc((100vw - 1180px) / 2), 32px);
+  background: var(--topbar-bg);
+  gap: 16px;
+}
+
+.topbarActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--text-strong);
+  text-decoration: none;
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: var(--text-base);
+  letter-spacing: -0.3px;
+}
+
+.brand small {
+  display: block;
+  font: 600 var(--text-2xs) 'DM Sans', sans-serif;
+  letter-spacing: 1.5px;
+  color: var(--text-faint);
+  margin-top: 2px;
+}
+
+.brandMark {
+  height: 37px;
+  width: 37px;
+  border-radius: 12px;
+  background: var(--accent-bright);
+  color: var(--accent-on);
+  display: grid;
+  place-items: center;
+  font: 800 var(--text-sm) Manrope, sans-serif;
+}
+
+.topProgress {
+  width: 180px;
+}
+
+.progressCopy {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-subtle);
+  font-size: var(--text-sm);
+  margin-bottom: 8px;
+}
+
+.progressCopy b {
+  color: var(--text-strong);
+}
+
+.progressTrack {
+  height: 5px;
+  background: var(--progress-track);
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.progressTrack div {
+  height: 100%;
+  background: var(--progress-fill);
+  border-radius: 9px;
+  transition: width 0.3s;
+}
+
+.themeToggle {
+  height: 36px;
+  width: 36px;
+  border: 1px solid var(--icon-button-border);
+  border-radius: 10px;
+  background: var(--icon-button-bg);
+  color: var(--icon-button-text);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.themeToggle:hover {
+  color: var(--icon-hover-text);
+  border-color: var(--icon-hover-border);
+}
+
+@media (max-width: 520px) {
+  .topbar {
+    padding: 0 17px;
+  }
+
+  .topProgress {
+    width: 115px;
+  }
+}

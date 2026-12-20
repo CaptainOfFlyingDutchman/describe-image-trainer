@@ -1,0 +1,21 @@
+.empty {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  color: var(--text);
+}
+
+.empty p {
+  color: var(--text-muted);
+}
+
+.empty button {
+  background: var(--accent-bright);
+  color: var(--accent-on);
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}

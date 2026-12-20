@@ -1,0 +1,218 @@
+.sidebar {
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  border-radius: 16px;
+  padding: 20px 14px;
+  min-height: 590px;
+}
+
+.sectionLabel {
+  font-size: var(--text-2xs);
+  letter-spacing: 1.6px;
+  color: var(--text-faint);
+  font-weight: 700;
+  margin: 2px 7px 12px;
+}
+
+.modeButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  text-align: left;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 3px 0;
+}
+
+.modeButton:hover {
+  background: var(--mode-hover);
+}
+
+.modeButton.active {
+  background: var(--mode-active-bg);
+  border-color: var(--mode-active-border);
+  color: var(--mode-active-text);
+}
+
+.modeIcon {
+  height: 32px;
+  width: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--mode-icon-bg);
+  color: var(--accent);
+  font-size: var(--text-lg);
+}
+
+.modeButton b,
+.modeButton small {
+  display: block;
+}
+
+.modeButton b {
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.modeButton small {
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+  color: var(--text-faint);
+  margin-top: 3px;
+}
+
+.sideDivider {
+  height: 1px;
+  background: var(--divider);
+  margin: 19px 4px;
+}
+
+.selectLabel {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  margin: 0 7px 8px;
+}
+
+.sidebar select {
+  width: 100%;
+  background: var(--surface-3);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  padding: 10px;
+  border-radius: 8px;
+  font: 500 var(--text-sm) 'DM Sans', sans-serif;
+  outline: none;
+}
+
+.filterList {
+  display: grid;
+  gap: 3px;
+  margin-top: 13px;
+}
+
+.filterList button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  padding: 9px 8px;
+  border-radius: 7px;
+  font: 500 var(--text-sm) 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+.filterList button:hover,
+.filterList button.selected {
+  background: var(--filter-hover-bg);
+  color: var(--filter-hover-text);
+}
+
+.filterList span {
+  font-size: var(--text-xs);
+  color: var(--text-subtle);
+}
+
+.miniMastery {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 4px 5px;
+}
+
+.masteryRing {
+  --progress: 0%;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--accent-bright) var(--progress), var(--mastery-track) 0);
+  position: relative;
+}
+
+.masteryRing::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: var(--mastery-inner);
+}
+
+.masteryRing span {
+  position: relative;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+}
+
+.miniMastery b,
+.miniMastery small {
+  display: block;
+}
+
+.miniMastery b {
+  font-size: var(--text-sm);
+}
+
+.miniMastery small {
+  font-size: var(--text-2xs);
+  color: var(--text-faint);
+  margin-top: 4px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+  }
+
+  .sidebar > .sectionLabel,
+  .sidebar > .sideDivider,
+  .sidebar > .selectLabel,
+  .sidebar > select,
+  .sidebar > .filterList,
+  .sidebar > .miniMastery {
+    display: none;
+  }
+
+  .modeButton {
+    margin: 0;
+    padding: 8px;
+  }
+
+  .modeButton small {
+    display: none;
+  }
+
+  .modeButton b {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 520px) {
+  .sidebar {
+    padding: 8px;
+    gap: 4px;
+  }
+
+  .modeButton {
+    gap: 6px;
+    padding: 8px 5px;
+  }
+
+  .modeIcon {
+    width: 27px;
+    height: 27px;
+  }
+}

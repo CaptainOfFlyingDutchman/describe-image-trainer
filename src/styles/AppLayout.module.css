@@ -1,0 +1,32 @@
+.appShell {
+  min-height: 100vh;
+}
+
+.main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 56px 32px 24px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 235px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 850px) {
+  .main {
+    padding: 36px 20px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .main {
+    padding: 28px 14px;
+  }
+}
