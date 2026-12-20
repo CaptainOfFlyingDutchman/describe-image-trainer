@@ -23,16 +23,18 @@ export function RecallStudyCard({
   onRate,
   onToggleHint,
 }: RecallStudyCardProps) {
+  const showAnswer = revealed || mode === 'answer-mode'
+
   return (
     <div className={cardStyles.studyCard}>
       <div className={cardStyles.promptLabel}>
-        {mode === 'flashcards' ? 'WHEN SHOULD YOU USE THIS?' : 'RECALL THE PHRASE'}
+        {mode === 'quick-recall' ? 'RECALL THE PHRASE' : 'WHEN SHOULD YOU USE THIS?'}
       </div>
       <h3>{current.meaning}</h3>
       <div className={cardStyles.thinkDivider}>
         <span>YOUR TURN</span>
       </div>
-      {revealed ? (
+      {showAnswer ? (
         <div className={styles.answerPanel}>
           <div className={styles.answerLabel}>
             <Check size={15} /> THE PHRASE
@@ -53,7 +55,7 @@ export function RecallStudyCard({
           </button>
         </div>
       )}
-      {revealed && (
+      {showAnswer && (
         <div className={styles.rateActions}>
           <button type="button" className={styles.missedButton} onClick={() => onRate('missed')}>
             <X size={16} /> Need practice

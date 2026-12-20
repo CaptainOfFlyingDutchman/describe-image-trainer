@@ -28,6 +28,7 @@ type StudyAreaProps = {
 
 const modeHeading: Record<Mode, string> = {
   flashcards: 'Build your recall',
+  'answer-mode': 'Review with answers visible',
   'multiple-choice': 'Pick the best fit',
   'quick-recall': 'Think before you reveal',
 }

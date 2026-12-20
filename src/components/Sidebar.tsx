@@ -46,6 +46,17 @@ export function Sidebar({
         </button>
         <button
           type="button"
+          className={`${styles.modeButton} ${mode === 'answer-mode' ? styles.active : ''}`}
+          onClick={() => onStartMode('answer-mode')}
+        >
+          <span className={styles.modeIcon}>▥</span>
+          <span>
+            <b>Study answers</b>
+            <small>Phrases revealed</small>
+          </span>
+        </button>
+        <button
+          type="button"
           className={`${styles.modeButton} ${mode === 'multiple-choice' ? styles.active : ''}`}
           onClick={() => onStartMode('multiple-choice')}
         >

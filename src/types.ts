@@ -1,4 +1,4 @@
-export type Mode = 'flashcards' | 'multiple-choice' | 'quick-recall'
+export type Mode = 'flashcards' | 'answer-mode' | 'multiple-choice' | 'quick-recall'
 export type Result = 'known' | 'missed'
 export type StudyFilter = 'all' | 'missed' | 'new'
 

@@ -55,8 +55,8 @@ export default function App() {
     return shuffle([current, ...wrong])
   }, [current])
 
-  function resetCardUi() {
-    setRevealed(false)
+  function resetCardUi(forMode: Mode = mode) {
+    setRevealed(forMode === 'answer-mode')
     setChoice(null)
     setShowHint(false)
   }
@@ -71,9 +71,9 @@ export default function App() {
           : base
     setDeck(shuffle(chosen))
     setIndex(0)
-    resetCardUi()
     setMode(nextMode)
     setFilter(nextFilter)
+    resetCardUi(nextMode)
   }
 
   function start(nextMode = mode, nextFilter = filter) {
@@ -122,7 +122,7 @@ export default function App() {
 
   function previous() {
     setIndex(i => (i - 1 + deck.length) % deck.length)
-    setRevealed(false)
+    setRevealed(mode === 'answer-mode')
     setChoice(null)
   }
 
