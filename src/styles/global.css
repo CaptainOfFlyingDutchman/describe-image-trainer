@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --accent: #2f9b6a;
+  --accent-bright: #a6e3c1;
+  --accent-on: #17251f;
+  --accent-hover: #3eb57a;
+  --violet: #6b5fc7;
+
+  --text: #1a1f2a;
+  --text-strong: #0f1218;
+  --text-muted: #5f6878;
+  --text-subtle: #8a929f;
+  --text-faint: #9ba2b1;
+
+  --bg: #f4f6fa;
+  --bg-body: radial-gradient(ellipse at 72% 0%, #e8e4f8 0%, #f4f6fa 42%);
+  --topbar-bg: #ffffffeb;
+  --topbar-border: #e4e8ef;
+
+  --surface-1: #ffffff;
+  --surface-2: #f0f2f7;
+  --surface-3: #e4e8f0;
+  --surface-inset: #e8ebf2;
+
+  --border: #dfe3eb;
+  --border-strong: #c8ced9;
+  --divider: #e4e8ef;
+
+  --shadow-card: 0 18px 50px rgba(15, 23, 42, 0.08);
+  --card-glow: #6b5fc712;
+  --card-gradient-start: #ffffff;
+  --card-gradient-end: #f5f7fb;
+
+  --progress-track: #dce1ea;
+  --progress-fill: #2f9b6a;
+
+  --mode-hover: #e8ebf2;
+  --mode-active-bg: #e2f4ea;
+  --mode-active-border: #9fd4b8;
+  --mode-active-text: #1a3d2c;
+  --mode-icon-bg: #e8ebf2;
+
+  --filter-hover-bg: #e8ebf2;
+  --filter-hover-text: #1a3d2c;
+
+  --mastery-track: #dce1ea;
+  --mastery-inner: #ffffff;
+
+  --icon-button-bg: #f0f2f7;
+  --icon-button-border: #c8ced9;
+  --icon-button-text: #5f6878;
+  --icon-hover-border: #5a9e7a;
+  --icon-hover-text: #2f9b6a;
+
+  --pill-bg: #e2f4ea;
+  --pill-text: #2a7d55;
+
+  --think-line: #dce1ea;
+  --answer-dots: #a8b0bd;
+
+  --answer-panel-bg: #e8f5ee;
+  --answer-panel-border: #9fd4b8;
+  --answer-title: #1e6b45;
+  --answer-body: #2d4a3a;
+  --answer-em: #5a7d68;
+
+  --missed-bg: #fceef0;
+  --missed-border: #e8a8b2;
+  --missed-text: #9e3d4f;
+
+  --known-bg: #e8f5ee;
+  --known-border: #9fd4b8;
+  --known-text: #1e6b45;
+
+  --nav-hover-border: #5a9e7a;
+  --nav-hover-text: #1e6b45;
+  --nav-primary-bg: #e2f4ea;
+  --nav-primary-border: #9fd4b8;
+  --nav-primary-text: #1e6b45;
+
+  --dot-inactive: #c8ced9;
+  --dot-active: #2f9b6a;
+
+  --kbd-border: #c8ced9;
+  --kbd-text: #5f6878;
+
+  --choice-bg: #f5f7fb;
+  --choice-border: #c8ced9;
+  --choice-badge-bg: #e4e8f0;
+  --choice-badge-text: #5f6878;
+  --choice-hover-bg: #e8f5ee;
+  --choice-hover-border: #7bc49a;
+
+  --choice-correct-bg: #e8f5ee;
+  --choice-correct-border: #5e9b78;
+  --choice-correct-text: #1e6b45;
+
+  --choice-wrong-bg: #fceef0;
+  --choice-wrong-border: #d48490;
+  --choice-wrong-text: #9e3d4f;
+
+  --feedback-good-bg: #e8f5ee;
+  --feedback-good-border: #9fd4b8;
+  --feedback-good-text: #1e6b45;
+
+  --feedback-bad-bg: #fceef0;
+  --feedback-bad-border: #e8a8b2;
+  --feedback-bad-text: #9e3d4f;
+
+  --note-bg: #f0f2f7;
+  --note-border: #dfe3eb;
+  --note-icon-bg: #e2f4ea;
+  --note-icon-text: #2f9b6a;
+  --note-body: #5f6878;
+  --note-button: #8a929f;
+  --note-button-hover: #9e3d4f;
+
+  --footer: #8a929f;
+
+  --meta-sep: #c8ced9;
+
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+  font-weight: 400;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --accent: #a6e3c1;
+  --accent-bright: #a6e3c1;
+  --accent-on: #17251f;
+  --accent-hover: #c0f1d3;
+  --violet: #a99bff;
+
+  --text: #eef0f6;
+  --text-strong: #f4f5f8;
+  --text-muted: #9ba2b1;
+  --text-subtle: #8d95a5;
+  --text-faint: #858d9d;
+
+  --bg: #10131b;
+  --bg-body: radial-gradient(ellipse at 72% 0%, #24233b 0%, #10131b 42%);
+  --topbar-bg: #11141de8;
+  --topbar-border: #292d3a;
+
+  --surface-1: #171b25;
+  --surface-2: #1a1f2a;
+  --surface-3: #202530;
+  --surface-inset: #252c39;
+
+  --border: #2b303d;
+  --border-strong: #343b49;
+  --divider: #2b303c;
+
+  --shadow-card: 0 18px 50px #00000025;
+  --card-glow: #a99bff08;
+  --card-gradient-start: #202532;
+  --card-gradient-end: #191e29;
+
+  --progress-track: #303542;
+  --progress-fill: #a6e3c1;
+
+  --mode-hover: #202633;
+  --mode-active-bg: #252d35;
+  --mode-active-border: #384b43;
+  --mode-active-text: #eff8f2;
+  --mode-icon-bg: #252c39;
+
+  --filter-hover-bg: #252c37;
+  --filter-hover-text: #e8f5ed;
+
+  --mastery-track: #343b48;
+  --mastery-inner: #171b25;
+
+  --icon-button-bg: #1a1f2a;
+  --icon-button-border: #343b49;
+  --icon-button-text: #aeb8c7;
+  --icon-hover-border: #668675;
+  --icon-hover-text: #a6e3c1;
+
+  --pill-bg: #27342f;
+  --pill-text: #a6e3c1;
+
+  --think-line: #353c4a;
+  --answer-dots: #596273;
+
+  --answer-panel-bg: #1b2b26;
+  --answer-panel-border: #365345;
+  --answer-title: #c5f1d5;
+  --answer-body: #d4e2d9;
+  --answer-em: #a6b8ad;
+
+  --missed-bg: #29242a;
+  --missed-border: #59414a;
+  --missed-text: #e9a8b2;
+
+  --known-bg: #24372e;
+  --known-border: #3d6551;
+  --known-text: #b7ebca;
+
+  --nav-hover-border: #697e72;
+  --nav-hover-text: #d8f5e3;
+  --nav-primary-bg: #252e32;
+  --nav-primary-border: #3b5548;
+  --nav-primary-text: #c3f0d2;
+
+  --dot-inactive: #4c5565;
+  --dot-active: #a6e3c1;
+
+  --kbd-border: #3b4250;
+  --kbd-text: #aab2c1;
+
+  --choice-bg: #252b38;
+  --choice-border: #3a4150;
+  --choice-badge-bg: #343d4c;
+  --choice-badge-text: #b9c2d0;
+  --choice-hover-bg: #2a3733;
+  --choice-hover-border: #789b85;
+
+  --choice-correct-bg: #24392e;
+  --choice-correct-border: #5e9b78;
+  --choice-correct-text: #c4f0d2;
+
+  --choice-wrong-bg: #39272d;
+  --choice-wrong-border: #a45d68;
+  --choice-wrong-text: #efb4bd;
+
+  --feedback-good-bg: #1d3027;
+  --feedback-good-border: #3b6650;
+  --feedback-good-text: #bfe9ce;
+
+  --feedback-bad-bg: #34262b;
+  --feedback-bad-border: #71444e;
+  --feedback-bad-text: #edb8c0;
+
+  --note-bg: #171c26;
+  --note-border: #303747;
+  --note-icon-bg: #2b3432;
+  --note-icon-text: #a6e3c1;
+  --note-body: #8f98a8;
+  --note-button: #8e98a8;
+  --note-button-hover: #e4b3bb;
+
+  --footer: #586273;
+
+  --meta-sep: #555e6d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-body);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.2s ease;
+}
