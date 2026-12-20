@@ -13,6 +13,20 @@ npm run dev
 
 Open the local URL printed by Vite (usually http://localhost:5173).
 
+## Live app (GitHub Pages)
+
+After pushing to `main` and enabling Pages (see below), the app is at:
+
+**https://captainofflyingdutchman.github.io/describe-image-trainer/**
+
+### One-time GitHub setup
+
+1. Open the repo on GitHub → **Settings** → **Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+3. Push to `main` or run the **Deploy to GitHub Pages** workflow manually under **Actions**.
+
+Each push to `main` rebuilds and redeploys automatically.
+
 ## Features
 
 - 58 phrases grouped by purpose: addition, emphasis, sequence, condition, contrast, paraphrasing, trends, variation and conclusion.
