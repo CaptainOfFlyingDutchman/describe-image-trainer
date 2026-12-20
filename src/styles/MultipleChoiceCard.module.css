@@ -75,6 +75,9 @@
   padding: 12px 14px;
   font-size: var(--text-sm);
   line-height: var(--leading-normal);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
 .feedback.good {
@@ -100,7 +103,8 @@
 }
 
 .feedback button {
-  float: right;
+  align-self: flex-end;
+  margin-top: 6px;
   display: flex;
   align-items: center;
   gap: 6px;
